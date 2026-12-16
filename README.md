@@ -39,3 +39,9 @@ pip install pyusb pyserial
 ## Credits
 - [@chaosmaster](https://github.com/chaosmaster)
 - [@xyzz](https://github.com/xyzz)
+
+
+git clone https://github.com/bkerler/oppo_decrypt.git
+cd oppo_decrypt
+pip3 install pycryptodome docopt
+python3 ofp_mtk_decrypt.py path/to/firmware.ofp extracted_rom/
